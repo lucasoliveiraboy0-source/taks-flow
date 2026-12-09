@@ -1,2 +1,2 @@
 # taks-flow
-Repositório do projeto final do curso Full-stack
+Repositório do projeto final do curso Full-Stack
